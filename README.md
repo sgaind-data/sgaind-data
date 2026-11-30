@@ -15,7 +15,6 @@ M.S. Advanced Data Analytics (AI concentration) + MBA in Business Analytics, Uni
 ## 💼 Currently
  
 - **Generative AI Engineer @ Think Round** — LLM evaluation frameworks (LLM-as-a-judge), RAG pipelines, and LangGraph multi-agent systems with guardrails
-- **Generative AI Associate, Data Annotation @ Innodata** — evaluating LLM outputs and creating SFT and RLHF training data for frontier AI clients
 - **Open to:** Generative AI Engineer, ML Engineer, Data Engineer, Data/BI Analyst and Business Analyst roles · US, open to relocation
 - **Portfolio:** [sgaind-data.github.io](https://sgaind-data.github.io): projects, live demos, dashboards and résumé
 ---
@@ -93,4 +92,5 @@ M.S. Advanced Data Analytics (AI concentration) + MBA in Business Analytics, Uni
   <img height="160" src="https://github-readme-stats.shion.dev/api?username=sgaind-data&theme=dark&include_all_commits=true&count_private=true" />
   <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sgaind-data&theme=dark&layout=compact" />
 </p>
+ 
  
